@@ -72,3 +72,5 @@ The `strictTypeChecked` rules can change in minor dependency updates.
 Commit the app lockfile and review updates.
 
 See the [typescript-eslint preset documentation](https://typescript-eslint.io/users/configs/).
+
+<!-- throwaway end-to-end test; do not merge. -->
